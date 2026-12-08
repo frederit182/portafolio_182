@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Enfoque · Tablero de tareas</title>
+    <link rel="stylesheet" href="../demo.css" />
+    <script type="module" src="./enfoque.jsx"></script>
+  </head>
+  <body>
+    <a class="skip" href="#demo">Saltar a la demo</a>
+    <header class="demo-nav">
+      <a href="../#proyectos">Volver al portafolio</a><span>React</span>
+    </header>
+    <main id="demo" class="demo">
+      <header class="demo-hero">
+        <h1>Enfoque</h1>
+        <p>
+          Organiza tareas y sigue su progreso. Los cambios se guardan en este
+          navegador.
+        </p>
+      </header>
+      <div id="app">
+        <noscript>Activa JavaScript para usar el tablero.</noscript>
+      </div>
+      <section class="case">
+        <h2>Caso UX</h2>
+        <p>
+          <strong>Problema.</strong> En una lista plana, el estado de cada tarea
+          se pierde al revisar el trabajo pendiente.
+        </p>
+        <p>
+          <strong>Decisión.</strong> El tablero agrupa por estado y permite
+          mover tarjetas con un selector que funciona con teclado.
+        </p>
+        <p>
+          <strong>Prueba propuesta.</strong> Pide a alguien que cree una tarea
+          urgente y la mueva a Hecho usando solo el teclado.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
