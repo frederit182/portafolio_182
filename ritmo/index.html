@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Ritmo · Hábitos diarios</title>
+    <link rel="stylesheet" href="../demo.css" />
+    <script type="module" src="./ritmo.js"></script>
+  </head>
+  <body class="ritmo">
+    <a class="skip" href="#demo">Saltar a la demo</a>
+    <header class="demo-nav">
+      <a href="../#proyectos">Volver al portafolio</a><span>JavaScript</span>
+    </header>
+    <main id="demo" class="demo">
+      <header class="demo-hero">
+        <h1>Ritmo</h1>
+        <p>
+          Crea hábitos, marca los que cumpliste y revisa tu avance por día. Los
+          cambios se guardan en este navegador.
+        </p>
+      </header>
+      <section class="panel" aria-labelledby="avance">
+        <h2 id="avance">Avance del día</h2>
+        <div class="controls">
+          <label class="field"
+            >Fecha<input type="date" id="date" disabled
+          /></label>
+        </div>
+        <p class="status" id="progress-label" aria-live="polite">
+          Cargando hábitos…
+        </p>
+        <progress
+          id="progress"
+          aria-labelledby="progress-label"
+          max="1"
+          value="0"
+        ></progress>
+      </section>
+      <section class="panel" aria-labelledby="habitos">
+        <h2 id="habitos">Mis hábitos</h2>
+        <form class="controls" id="habit-form">
+          <label class="field wide"
+            >Nuevo hábito<input
+              name="habit"
+              disabled
+              required
+              maxlength="60"
+              placeholder="Ej. Leer 15 minutos" /></label
+          ><button disabled>Agregar hábito</button>
+        </form>
+        <p class="status" id="notice" role="status"></p>
+        <p class="empty" id="empty" hidden>
+          Agrega tu primer hábito para comenzar.
+        </p>
+        <ul class="rows" id="habits"></ul>
+        <noscript>Activa JavaScript para usar el registro de hábitos.</noscript>
+      </section>
+      <section class="case">
+        <h2>Caso UX</h2>
+        <p>
+          <strong>Problema.</strong> Al revisar una rutina, cuesta distinguir
+          qué ya se hizo hoy.
+        </p>
+        <p>
+          <strong>Decisión.</strong> La fecha controla las marcas del día y el
+          avance se ve junto al selector.
+        </p>
+        <p>
+          <strong>Prueba propuesta.</strong> Pide a alguien que cree un hábito,
+          lo marque hoy y verifique que ayer aparezca pendiente.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
