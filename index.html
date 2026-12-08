@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="Portafolio de desarrollo front-end y UX con demos en JavaScript, React y Vue."
+    />
+    <meta name="theme-color" content="#17132b" />
+    <title>Portafolio · Front-end &amp; UX</title>
+    <link rel="stylesheet" href="./portfolio.css" />
+  </head>
+  <body>
+    <a class="skip" href="#contenido">Saltar al contenido</a>
+    <header class="site-header" id="inicio">
+      <div class="wrap header-inner">
+        <a class="brand" href="#inicio"
+          ><span aria-hidden="true">&lt;/&gt;</span> Portafolio</a
+        >
+        <nav aria-label="Principal">
+          <a href="#proyectos">Proyectos</a><a href="#enfoque">Perfil</a>
+        </nav>
+      </div>
+    </header>
+    <main id="contenido">
+      <section class="hero" aria-labelledby="titulo">
+        <div class="wrap hero-grid">
+          <div class="intro">
+            <h1 id="titulo">Front-end<br /><em>&amp; UX.</em></h1>
+            <p>
+              Exploro cómo el diseño y el código pueden hacer más simples las
+              tareas de todos los días. Aquí puedes probar tres interfaces
+              hechas para eso.
+            </p>
+            <a class="button primary" href="#proyectos">Explorar proyectos</a>
+          </div>
+          <div class="hero-visual" aria-hidden="true">
+            <div class="orbit orbit-outer"></div>
+            <div class="orbit orbit-inner"></div>
+            <div class="window">
+              <div class="window-bar">
+                <i></i><i></i><i></i><span>interfaz.js</span>
+              </div>
+              <div class="window-body">
+                <span><b>const</b> interfaz = {</span
+                ><span>&nbsp; diseño: <i>'accesible'</i>,</span
+                ><span>&nbsp; código: <i>'claro'</i>,</span
+                ><span>&nbsp; propósito: <i>'resolver'</i></span
+                ><span>};</span>
+              </div>
+            </div>
+            <div class="visual-sticker">UX<span>✳</span></div>
+          </div>
+        </div>
+      </section>
+      <section
+        class="work wrap"
+        id="proyectos"
+        aria-labelledby="proyectos-titulo"
+      >
+        <div class="section-head">
+          <h2 id="proyectos-titulo">Proyectos</h2>
+          <p>
+            Prueba las demos y explora las decisiones de diseño detrás de cada
+            una.
+          </p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <div class="art art-ritmo" aria-hidden="true">
+              <div class="mock">
+                <strong>Ritmo</strong><small>Hábitos de hoy</small>
+                <div class="mock-row"><b>✓</b> Leer 15 minutos</div>
+                <div class="mock-row"><b>✓</b> Caminar</div>
+                <div class="mock-row"><b>○</b> Practicar JavaScript</div>
+                <div class="bar"></div>
+              </div>
+            </div>
+            <div class="card-copy">
+              <p class="stack">HTML · CSS · JavaScript</p>
+              <h3>Ritmo</h3>
+              <p>
+                Un registro de hábitos para crear una rutina y ver tu progreso
+                diario.
+              </p>
+              <a href="./ritmo/" class="button outline">Probar Ritmo</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="art art-enfoque" aria-hidden="true">
+              <div class="mock">
+                <strong>Enfoque</strong><small>Mi tablero</small>
+                <div class="mock-board">
+                  <div><b>Pendiente</b><span>Boceto</span></div>
+                  <div><b>En curso</b><span>Prototipo</span></div>
+                  <div><b>Hecho</b><span>Ideas</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="card-copy">
+              <p class="stack">React · JSX · CSS</p>
+              <h3>Enfoque</h3>
+              <p>
+                Un tablero para organizar tareas por estado, prioridad y fecha
+                de entrega.
+              </p>
+              <a href="./enfoque/" class="button outline">Probar Enfoque</a>
+            </div>
+          </article>
+          <article class="card">
+            <div class="art art-mercado" aria-hidden="true">
+              <div class="mock">
+                <strong>Mercado</strong><small>Catálogo de papelería</small>
+                <div class="mock-shop">
+                  <div><b>▤</b><span>Cuaderno</span></div>
+                  <div><b>✎</b><span>Lápices</span></div>
+                  <div><b>▦</b><span>Agenda</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="card-copy">
+              <p class="stack">Vue.js · JavaScript · CSS</p>
+              <h3>Mercado</h3>
+              <p>
+                Un catálogo de papelería con búsqueda, filtros y un carrito
+                interactivo.
+              </p>
+              <a href="./mercado/" class="button outline">Probar Mercado</a>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="profile" id="enfoque">
+        <div class="wrap profile-grid">
+          <h2>Diseño, código<br />y experiencia de uso.</h2>
+          <div>
+            <p>
+              Este portafolio reúne tres proyectos de práctica. Cada demo parte
+              de una tarea concreta y muestra cómo el diseño de la interfaz
+              ayuda a completarla.
+            </p>
+            <p>
+              El trabajo combina diseño adaptable, formularios etiquetados y
+              mensajes que orientan al usuario cuando una lista está vacía o una
+              búsqueda no devuelve resultados.
+            </p>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer class="wrap footer">
+      <span>Portafolio · Front-end &amp; UX</span
+      ><a href="#inicio">Volver al inicio</a>
+    </footer>
+  </body>
+</html>
