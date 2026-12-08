@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Mercado · Catálogo y carrito</title>
+    <link rel="stylesheet" href="../demo.css" />
+    <script type="module" src="./mercado.js"></script>
+  </head>
+  <body class="mercado">
+    <a class="skip" href="#demo">Saltar a la demo</a>
+    <header class="demo-nav">
+      <a href="../#proyectos">Volver al portafolio</a><span>Vue.js</span>
+    </header>
+    <main id="demo" class="demo">
+      <header class="demo-hero">
+        <h1>Mercado</h1>
+        <p>
+          Explora un catálogo ficticio de papelería y arma un carrito de prueba.
+          El carrito se guarda en este navegador.
+        </p>
+      </header>
+      <div id="app">
+        <noscript>Activa JavaScript para usar el catálogo.</noscript>
+      </div>
+      <section class="case">
+        <h2>Caso UX</h2>
+        <p>
+          <strong>Problema.</strong> Encontrar un producto y calcular el costo
+          de varios artículos toma tiempo si hay que revisar todo el catálogo.
+        </p>
+        <p>
+          <strong>Decisión.</strong> La búsqueda se combina con filtros de
+          categoría. El carrito muestra unidades y total después de cada cambio.
+        </p>
+        <p>
+          <strong>Prueba propuesta.</strong> Pide a alguien que busque un
+          cuaderno, agregue dos unidades y compruebe cuánto cambia el total al
+          quitar una.
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
